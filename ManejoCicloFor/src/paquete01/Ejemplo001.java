@@ -21,6 +21,10 @@ public class Ejemplo001 {
             cadenaFinal = String.format("%s%d\n", 
                     cadenaFinal,i);
         }
+        /* no ingresa al primer for por que en la condicion dice que debe ser 
+        menor o igual a 10 y en este caso le pusimos 11 entonces ahi se acaba el
+        for. por que 11 es mayor a 10.
+        */
         
         for (int i = 1; i < 11; i++) {
             cadenaFinal = String.format("%s%d\n", 

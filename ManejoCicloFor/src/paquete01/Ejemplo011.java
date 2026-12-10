@@ -16,10 +16,15 @@ public class Ejemplo011 {
      */
     public static void main(String[] args) {
         
+         int suma = 0; 
+
         for (int i = 10; i >= 0; i--) {
             System.out.printf("%d\n", i);
+            suma = suma + i; 
         }
-        
+
+        System.out.printf("La suma total es: %d\n", suma);
+
         
     }
     
